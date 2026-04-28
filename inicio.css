@@ -1,13 +1,18 @@
-body{ 
-    background-color: black;
+body {
+  background-color: black;
 }
 
-
-h1{ 
-    color: white;
+h1 {
+  color: white;
+  font-size: 40px;
 }
 
+p {
+  color: rgb(5, 29, 243);
+  font-size: 18px;
+}
 
-p{
-    color: crimson;
- }
+a {
+  color: crimson;
+  font-size: 25px;
+}
